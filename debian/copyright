@@ -1,7 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Source: https://github.com/kubernetes/cri-api
 Upstream-Name: cri-api
-Upstream-Contact: TODO
 
 Files: *
 Copyright: 2019 Kubernetes
@@ -9,6 +8,7 @@ License: Apache-2.0
 
 Files: debian/*
 Copyright: 2024 Reinhard Tartler <siretart@tauware.de>
+           2025 Samuel Henrique <samueloph@debian.org>
 License: Apache-2.0
 Comment: Debian packaging is licensed under the same terms as upstream
 
